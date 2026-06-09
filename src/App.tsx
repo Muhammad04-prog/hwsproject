@@ -3,7 +3,7 @@ import { Button } from "./components/ui/button"
 function App() {
   return (
     <div className="p-4">
-      <Button>BUTTON</Button>
+      <Button>Click</Button>
     </div>
   )
 }
